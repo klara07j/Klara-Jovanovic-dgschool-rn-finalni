@@ -1,0 +1,37 @@
+[
+  {
+    "id": "1",
+    "city": "Paris",
+    "country": "France",
+    "description": "The City of Light, famous for the Eiffel Tower, world-class museums, and romantic atmosphere.",
+    "image": "paris"
+  },
+  {
+    "id": "2",
+    "city": "Tokyo",
+    "country": "Japan",
+    "description": "A vibrant blend of traditional temples and cutting-edge technology in the heart of Japan.",
+    "image": "tokyo"
+  },
+  {
+    "id": "3",
+    "city": "New York",
+    "country": "USA",
+    "description": "The Big Apple offers iconic landmarks, Broadway shows, and endless entertainment.",
+    "image": "newyork"
+  },
+  {
+    "id": "4",
+    "city": "Rome",
+    "country": "Italy",
+    "description": "An open-air museum with ancient ruins, stunning art, and delicious Italian cuisine.",
+    "image": "rome"
+  },
+  {
+    "id": "5",
+    "city": "Sydney",
+    "country": "Australia",
+    "description": "Beautiful beaches, the iconic Opera House, and a laid-back coastal lifestyle.",
+    "image": "sydney"
+  }
+]
